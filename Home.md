@@ -4,7 +4,7 @@ This is the Home Page of Re-implementation Collection Wiki. This Wiki is quite d
 
 ## What have been re-implemented?
 
-* **atoi**: Convert decimal string to integer
+* [**atoi**](atoi\(\)): Convert decimal string to integer
 
 * **itoa**: Convert integer to decimal string
 
