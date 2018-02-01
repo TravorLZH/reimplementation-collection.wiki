@@ -1,4 +1,3 @@
-## Introduction
 
 **atoi** is a function that converts decimal string into integer. Its prototype is
 
@@ -8,7 +7,7 @@
 extern int atoi(const char* nptr);
 ```
 
-`str` is the string to be converted
+`nptr` is the string to be converted
 
 ```c
 int n=atoi("-24");

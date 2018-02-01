@@ -8,4 +8,4 @@ This is the Home Page of Re-implementation Collection Wiki. This Wiki is quite d
 
 * [**itoa**](itoa\(\)): Convert integer to decimal string
 
-* [**vsprintf**](vfprintf\(\)): A fundamental function for creating printf family. I will gradually implement the rest of printf functions.
+* [**vsprintf**](vsprintf\(\)): A fundamental function for creating printf family. I will gradually implement the rest of printf functions.
